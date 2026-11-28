@@ -3,3 +3,4 @@
 .env.*
 *.env
 Episode11/saved_sessions/
+__pycache__/
